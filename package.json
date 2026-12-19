@@ -1,0 +1,26 @@
+{
+  "name": "creditpath",
+  "version": "0.1.0",
+  "private": true,
+  "description": "CreditPath — Credit health tracking and budget-aware credit card repayment planning.",
+  "type": "module",
+  "workspaces": [
+    "client",
+    "server"
+  ],
+  "engines": {
+    "node": ">=20.0.0",
+    "npm": ">=10.0.0"
+  },
+  "scripts": {
+    "dev": "concurrently -k -n server,client -c blue,green \"npm --workspace=server run dev\" \"npm --workspace=client run dev\"",
+    "build": "npm --workspace=client run build",
+    "start": "npm --workspace=server run start",
+    "test": "npm --workspace=server run test",
+    "db:seed": "npm --workspace=server run db:seed",
+    "db:reset": "npm --workspace=server run db:reset"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}

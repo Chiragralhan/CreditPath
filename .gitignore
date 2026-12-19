@@ -1,0 +1,50 @@
+# Dependencies
+node_modules/
+
+# Production builds
+dist/
+client/dist/
+build/
+
+# SQLite database files
+*.db
+*.db-wal
+*.db-shm
+*.db-journal
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+*.sqlite3
+*.sqlite3-wal
+*.sqlite3-shm
+server/data/
+
+# Internal documentation (kept locally, not published)
+/docs/
+
+# Environment variables, credentials, and secrets
+.env
+.env.local
+.env.*.local
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# Test and temporary artifacts
+coverage/
+tmp/
+.tmp/
+*.tmp
+
+# OS and IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

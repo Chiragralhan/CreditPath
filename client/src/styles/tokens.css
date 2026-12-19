@@ -1,0 +1,41 @@
+:root {
+  /* Brand & action palette */
+  --cp-forest: #123c32;
+  --cp-forest-hover: #0e3129;
+  --cp-action: #167d5a;
+  --cp-action-hover: #12674a;
+
+  /* Typography */
+  --cp-text: #172b25;
+  --cp-text-secondary: #5a6b64;
+  --cp-text-muted: #6e7f78;
+
+  /* Surfaces & borders */
+  --cp-bg: #f6f8f5;
+  --cp-surface: #ffffff;
+  --cp-surface-subtle: #f0f4f0;
+  --cp-border: #e3e9e4;
+  --cp-border-strong: #ced8d0;
+
+  /* Semantic feedback */
+  --cp-success-bg: #e8f5ed;
+  --cp-success-text: #145e41;
+  --cp-success-border: #c4e4d0;
+  --cp-warning-bg: #fff4de;
+  --cp-warning-text: #8a5810;
+  --cp-warning-border: #f2d699;
+  --cp-error-bg: #fdecec;
+  --cp-error-text: #a93636;
+  --cp-error-border: #f4c5c5;
+  --cp-info-bg: #eef4f2;
+  --cp-info-text: #2b4f45;
+  --cp-info-border: #d3e0dc;
+
+  /* Layout & radii */
+  --cp-sidebar-width: 248px;
+  --cp-header-height: 60px;
+  --cp-radius-card: 14px;
+  --cp-radius-control: 10px;
+  --cp-shadow-card: 0 1px 2px rgba(18, 60, 50, 0.04), 0 1px 1px rgba(18, 60, 50, 0.02);
+  --cp-shadow-elevated: 0 10px 30px -10px rgba(18, 60, 50, 0.14), 0 4px 10px -4px rgba(18, 60, 50, 0.06);
+}
